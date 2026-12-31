@@ -23,3 +23,7 @@ not found in database
 not found in app
 
 ![alt text](https://github.com/yissok/react-neo4j-POC/blob/master/img/notfound.png)
+
+## Git workflow
+
+Commit completed changes, push to the intended remote branch, and verify the remote contains the commit.
